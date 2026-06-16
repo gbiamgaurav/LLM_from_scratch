@@ -1,0 +1,7 @@
+
+jupyter
+ipykernel
+requests
+tiktoken
+torch
+numpy
